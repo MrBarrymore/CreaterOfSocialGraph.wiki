@@ -1,1 +1,1 @@
-![](https://drive.google.com/drive/folders/14Yw57wzo7omyD_vEeJQ5U8Z4ZYEM7RZH)
+![](file:///C:/Users/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D1%8F/Desktop/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA.JPG)![](https://drive.google.com/drive/folders/14Yw57wzo7omyD_vEeJQ5U8Z4ZYEM7RZH)
