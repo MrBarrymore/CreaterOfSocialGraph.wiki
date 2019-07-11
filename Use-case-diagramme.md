@@ -1,1 +1,1 @@
-![Diagram](file:///E:/Lessons%20Java/Practice/1.%20Проектирование/Снимок.JPG)
+![Diagramm](file:///E:/Lessons%20Java/Practice/Diagramm.JPG)
