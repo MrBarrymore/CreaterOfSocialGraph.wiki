@@ -14,4 +14,4 @@
 ***
 
 Петр
-![Супонин Петр](https://drive.google.com/file/d/1FIaM9WbYu5OajfPxE9Qta-plDUe2hPg-/view?usp=sharing)
+![Супонин Петр](https://vk.com/photo45961385_457240178)
