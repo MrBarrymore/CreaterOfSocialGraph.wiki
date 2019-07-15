@@ -14,4 +14,4 @@
 ***
 
 Петр
-![Супонин Петр](https://yadi.sk/i/YOw5QVVGRE2qFQ)
+![Супонин Петр](https://pp.userapi.com/c855120/v855120358/95c57/5ZQvgWns7Qg.jpg)
