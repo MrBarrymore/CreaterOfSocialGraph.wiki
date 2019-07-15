@@ -4,8 +4,11 @@
 ***
 
 Владимир
+---
 ![Овсянников Владимир](https://pp.userapi.com/c848416/v848416656/1d8a4d/786lUetpU_A.jpg)
 ***
 
 Егор
+---
 ![Саломатов Егор](https://pp.userapi.com/c856128/v856128239/924fe/pJH0I5qbOAA.jpg)
+***
