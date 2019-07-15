@@ -14,4 +14,4 @@
 ***
 
 Петр
-![Супонин Петр](https://vk.com/photo45961385_457240178)
+![Супонин Петр](https://yadi.sk/i/YOw5QVVGRE2qFQ)
